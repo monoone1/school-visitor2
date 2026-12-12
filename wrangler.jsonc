@@ -1,0 +1,11 @@
+{
+  "name": "school-visitor2",
+  "main": "src/index.js",
+  "compatibility_date": "2025-01-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "school-visitor-db","database_id": "ba76bdca-a0d0-414a-82e2-7790d5001b43" }
+  ],
+  "triggers": {
+    "crons": ["0 23 * * 0-4"]
+  }
+}
